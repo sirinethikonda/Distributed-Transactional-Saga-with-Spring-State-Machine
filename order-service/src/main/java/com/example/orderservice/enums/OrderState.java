@@ -1,0 +1,13 @@
+package com.example.orderservice.enums;
+
+public enum OrderState {
+    ORDER_CREATED,
+    PAYMENT_PENDING,
+    PAYMENT_COMPLETED,
+    INVENTORY_RESERVED,
+    ORDER_COMPLETED,
+    ORDER_FAILED,
+    PAYMENT_FAILED,
+    INVENTORY_FAILED,
+    PAYMENT_CANCELLED
+}

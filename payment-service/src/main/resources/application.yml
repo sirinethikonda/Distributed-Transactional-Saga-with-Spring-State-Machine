@@ -1,0 +1,10 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: payment-service
+
+# Simulation Config
+simulation:
+  fail-order-id: ${FAILING_PAYMENT_ORDER_ID:201}
